@@ -1,0 +1,26 @@
+export const cvLabels = {
+  pt: {
+    contato: "CONTATO",
+    telefone: "TELEFONE",
+    email: "EMAIL",
+    endereco: "ENDEREÇO",
+    sobreMim: "SOBRE MIM",
+    experiencia: "EXPERIÊNCIA",
+    formacao: "FORMAÇÃO ACADÊMICA",
+    expertise: "EXPERTISE",
+    idiomas: "IDIOMAS",
+    redes: "REDES",
+  },
+  en: {
+    contato: "CONTACT",
+    telefone: "PHONE",
+    email: "EMAIL",
+    endereco: "ADDRESS",
+    sobreMim: "ABOUT ME",
+    experiencia: "EXPERIENCE",
+    formacao: "EDUCATION",
+    expertise: "SKILLS",
+    idiomas: "LANGUAGES",
+    redes: "LINKS",
+  },
+}

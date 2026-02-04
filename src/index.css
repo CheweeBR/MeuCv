@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@media print {
+  @page {
+    size: A4;
+    margin: 0;
+  }
+
+  html{
+    margin: 0;
+    padding: 0;
+  }
+
+    /* esconde tudo */
+  body * {
+    visibility: hidden !important;
+  }
+
+  /* mostra apenas a área do CV */
+  .print-root,
+  .print-root * {
+    visibility: visible !important;
+  }
+
+  /* fixa o CV no topo/esquerda do papel */
+  .print-root {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 210mm;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* extra: se você usar essa classe */
+  .no-print {
+    display: none !important;
+  }
+
+  /* cada .page é uma página */
+  .page {
+    width: 210mm;
+    height: 297mm;
+    box-sizing: border-box;
+
+    /* SUAS MARGENS AQUI (template) */
+    padding: 14mm 12mm 12mm 12mm;
+
+    overflow: hidden;
+    page-break-after: always;
+    break-after: page;
+
+    background: white;
+    color: black;
+  }
+
+  .page:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+
+  /* evita quebra dentro de blocos */
+  .avoid-break {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
